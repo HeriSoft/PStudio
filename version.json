@@ -1,18 +1,16 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "date": "2026-11-29",
-  "title": "Bản Free / Pro, Tách nền & tự cập nhật",
+  "title": "Sửa icon cửa sổ & tải cập nhật qua Drive",
   "notes": [
-    "Mới: Chia bản Free / Pro (dùng chung License Key với Voice Studio).",
-    "Mới: Free: tạo ảnh trên máy không giới hạn; Sửa, Ghép mặt, Tách nền tối đa 5 ảnh/tab/ngày.",
-    "Mới: Pro: mở toàn bộ tính năng, tối đa 50 ảnh/tab/ngày, Nhận diện danh tính & code phim.",
-    "Mới: Tab ✂ Tách nền: xuất PNG nền trong suốt.",
-    "Mới: Hiện phiên bản đang dùng và nút Cập nhật khi có bản mới."
+    "Sửa lỗi: Cửa sổ app và thanh taskbar hiện đúng icon Photo Studio (thay vì icon Python).",
+    "Cải tiến: Bản cập nhật tải từ Google Drive, tự chuyển sang GitHub nếu Drive lỗi."
   ],
-  "url": "https://github.com/HeriSoft/PStudio/releases/download/v1.0.0/PhotoStudio-1.0.0-update.zip",
-  "sha256": "036277025fb819f9df69d0bd113b3a6beac9d382e46caff475e2401629ad1d5a",
-  "size": 20551497,
-  "sig": "kb_R0rPSW9VKPTQEx4xXr3EuLS4qMCQhTL-BXR_dzoSo9_-c4dJ0cuNd10BUiTzic62jJHbiQGQJIPryW01HBw",
+  "url": "https://github.com/HeriSoft/PStudio/releases/download/v1.0.1/PhotoStudio-1.0.1-update.zip",
+  "mirrors": [],
+  "sha256": "de0babef765b4c0f968963c340152cf731aa01c420b4e9c6dfb8b085c463b719",
+  "size": 20553651,
+  "sig": "9kr6oUIUM6E2WmqvKypJOy29Vg6VNQYAbo5XzThu80jH4GRNzSzauG_Wpqwii5_VTvle_bf-iQl5ed2vup8bDw",
   "config_url": "https://drive.google.com/file/d/1y0TiKOXkfR-RpqIkesBGlKiDBAkCkBV4/view?usp=sharing",
   "config_sha256": "3b527ab43bc1d5deb4ab59aac41a80d8ba3dbc64fb656428206b5118a9c968ee",
   "config_sig": "0pFQ8oKSbpIdBMDef2WCMBf8YtB5K53fq2KsOkYjs-96uyUVhvRbDZnyGlsuYi8R2tgpFqoER6gl2EdTr3LuAQ"
