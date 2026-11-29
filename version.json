@@ -1,16 +1,15 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "date": "2026-11-29",
-  "title": "Sửa Nhận diện ảnh",
+  "title": "Nhận diện đúng tên người",
   "notes": [
-    "Sửa lỗi: Nhận diện: tải ảnh lên Google Lens và Yandex không còn bị lỗi \"không tìm thấy ô chọn file\" (trước đây bỏ qua bước quét ảnh).",
-    "Cải tiến: Khi Google không trả kết quả cho ảnh, app tự quét thêm Yandex nên tìm được người trong ảnh tốt hơn."
+    "Sửa lỗi: Nhận diện: ưu tiên tên từ Wikipedia và tên xuất hiện ở nhiều nguồn, không còn lấy nhầm @tên tài khoản của một bài đăng."
   ],
-  "url": "https://github.com/HeriSoft/PStudio/releases/download/v1.0.3/PhotoStudio-1.0.3-update.zip",
+  "url": "https://github.com/HeriSoft/PStudio/releases/download/v1.0.4/PhotoStudio-1.0.4-update.zip",
   "mirrors": [],
-  "sha256": "b5b3e0f44c0c4b0ccb606548f24af3fc53f19d184f6405d262ca00bfbf0ed996",
-  "size": 20565722,
-  "sig": "g2EWYJTDRFm-PUo-jNzkw8nfAWVp-YrXYAyovkWlhfK4J4ByTm16epj3n37gQvsqixBCkJ0cL-wsKHMBXDNUDw",
+  "sha256": "a5b43f962390e23270de46d60d2abb34743de26f2ad517acb7d0bbda4803ced1",
+  "size": 20573893,
+  "sig": "SH2d0Z_pGSdvGSVp9qYlYfLovj9KCwAHmpXRlEAY0DN5zjgx20m9j0Xjtol_w1uxEMTWO1Yltu_qyF31JkBOCA",
   "config_url": "https://drive.google.com/file/d/1y0TiKOXkfR-RpqIkesBGlKiDBAkCkBV4/view?usp=sharing",
   "config_sha256": "3b527ab43bc1d5deb4ab59aac41a80d8ba3dbc64fb656428206b5118a9c968ee",
   "config_sig": "0pFQ8oKSbpIdBMDef2WCMBf8YtB5K53fq2KsOkYjs-96uyUVhvRbDZnyGlsuYi8R2tgpFqoER6gl2EdTr3LuAQ"

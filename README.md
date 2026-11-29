@@ -2,4 +2,4 @@
 
 Repo này chỉ chứa `version.json` (đã ký số) và các bản cập nhật ở mục **Releases**. Photo Studio tự kiểm tra và hiện nút Cập nhật khi có bản mới.
 
-Bản mới nhất: **v1.0.3** – Sửa Nhận diện ảnh
+Bản mới nhất: **v1.0.4** – Nhận diện đúng tên người
