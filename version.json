@@ -1,16 +1,16 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.3",
   "date": "2026-11-29",
-  "title": "Sửa icon cửa sổ & tải cập nhật qua Drive",
+  "title": "Sửa Nhận diện ảnh",
   "notes": [
-    "Sửa lỗi: Cửa sổ app và thanh taskbar hiện đúng icon Photo Studio (thay vì icon Python).",
-    "Cải tiến: Bản cập nhật tải từ Google Drive, tự chuyển sang GitHub nếu Drive lỗi."
+    "Sửa lỗi: Nhận diện: tải ảnh lên Google Lens và Yandex không còn bị lỗi \"không tìm thấy ô chọn file\" (trước đây bỏ qua bước quét ảnh).",
+    "Cải tiến: Khi Google không trả kết quả cho ảnh, app tự quét thêm Yandex nên tìm được người trong ảnh tốt hơn."
   ],
-  "url": "https://github.com/HeriSoft/PStudio/releases/download/v1.0.1/PhotoStudio-1.0.1-update.zip",
+  "url": "https://github.com/HeriSoft/PStudio/releases/download/v1.0.3/PhotoStudio-1.0.3-update.zip",
   "mirrors": [],
-  "sha256": "de0babef765b4c0f968963c340152cf731aa01c420b4e9c6dfb8b085c463b719",
-  "size": 20553651,
-  "sig": "9kr6oUIUM6E2WmqvKypJOy29Vg6VNQYAbo5XzThu80jH4GRNzSzauG_Wpqwii5_VTvle_bf-iQl5ed2vup8bDw",
+  "sha256": "b5b3e0f44c0c4b0ccb606548f24af3fc53f19d184f6405d262ca00bfbf0ed996",
+  "size": 20565722,
+  "sig": "g2EWYJTDRFm-PUo-jNzkw8nfAWVp-YrXYAyovkWlhfK4J4ByTm16epj3n37gQvsqixBCkJ0cL-wsKHMBXDNUDw",
   "config_url": "https://drive.google.com/file/d/1y0TiKOXkfR-RpqIkesBGlKiDBAkCkBV4/view?usp=sharing",
   "config_sha256": "3b527ab43bc1d5deb4ab59aac41a80d8ba3dbc64fb656428206b5118a9c968ee",
   "config_sig": "0pFQ8oKSbpIdBMDef2WCMBf8YtB5K53fq2KsOkYjs-96uyUVhvRbDZnyGlsuYi8R2tgpFqoER6gl2EdTr3LuAQ"
