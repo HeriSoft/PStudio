@@ -1,26 +1,15 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "date": "2026-12-05",
-  "title": "Tự động cập nhật & nhận diện bỏ phiếu đa ngôn ngữ",
+  "title": "Cài đặt tự tải model",
   "notes": [
-    "Mới: Tự động cập nhật: app tự kiểm tra và tải ngầm bản mới, cài khi bạn mở lại Photo Studio (tắt/bật trong \"Có gì mới\").",
-    "Mới: Nhận diện quét Google Lens song song 4 ngôn ngữ (Anh, Hàn, Nhật, Việt), gộp ~50–70 nguồn rồi bỏ phiếu: hiện % nguồn đồng thuận, mức tin cậy và các ứng viên.",
-    "Mới: Đối chiếu Wikidata: gộp tên của cùng 1 người ở nhiều ngôn ngữ (Go Youn-jung = 고윤정), loại phim/nhóm/địa danh, hiện mô tả (vd. nữ diễn viên Hàn Quốc).",
-    "Sửa lỗi: Nhận diện: không còn lấy nhầm tên shop/quần áo (Zara, Poshmark…) làm danh tính.",
-    "Cải tiến: Nhận được tên một từ và hashtag lặp lại ở nhiều nguồn (vd. Leeseo, kèm tên nhóm IVE).",
-    "Mới: Nhận diện tên đa ngôn ngữ: Thái, Hàn, Trung, Nhật, Nga, Indonesia, Việt (kèm bí danh khác hệ chữ và tên nhóm).",
-    "Mới: Đọc watermark trên ảnh (vd. @tên Weibo/TikTok) để xác định danh tính.",
-    "Cải tiến: Khi chỉ một nguồn nhắc tên, ưu tiên nguồn giống ảnh nhất; lấy đúng tên từ link Wikipedia.",
-    "Sửa lỗi: Không còn gán mã phim / tên diễn viên khi quét khung hình chưa đủ tin cậy; hiện \"Chưa rõ danh tính\" thay vì đoán bừa.",
-    "Sửa lỗi: Không còn lấy cụm từ trong tiêu đề phim (vd. \"Hoàng Tử\", \"Korean Drama\") hay tên site làm danh tính.",
-    "Cải tiến: Ưu tiên dạng \"Tên (tên gốc)\" như Go Younjung (고윤정); gộp tên đảo họ/tên (Aragaki Yui = Yui Aragaki).",
-    "Sửa lỗi: Popup \"Có gì mới\" / \"Bản quyền\" cuộn được, nút đóng luôn hiện; đóng bằng Esc hoặc bấm ra ngoài."
+    "Cải tiến: install.bat tự tải model tạo ảnh (10 GB, tải tiếp được khi mất mạng, kiểm tra mã file) – không cần chép model thủ công."
   ],
-  "url": "https://github.com/HeriSoft/PStudio/releases/download/v1.0.5/PhotoStudio-1.0.5-update.zip",
+  "url": "https://github.com/HeriSoft/PStudio/releases/download/v1.0.6/PhotoStudio-1.0.6-update.zip",
   "mirrors": [],
-  "sha256": "df54af915b7331068670e32afea87a1bf381daf9063b58a759995242b6a69609",
-  "size": 20880471,
-  "sig": "TZIJxLibQbQGQX7ufGfWzfw5LVZC00J3EQYTqy_AuWJQcRbi4EfB22o3YiWstflyK3e3JWfiNzGMEwbSGAwZAg",
+  "sha256": "f5ca65252281006f8342962ffaeee1870c7bb0c49e3c260e5caadf61e47c3570",
+  "size": 21018790,
+  "sig": "amxGzLSweEzOv3jBz0IlHJT6_SK-PPG8338Y3WBf5vkcMzCaplI8rB4iKHMSdTF1b4VQ96Hb26xOoAMIbZXACg",
   "config_url": "https://drive.google.com/file/d/1y0TiKOXkfR-RpqIkesBGlKiDBAkCkBV4/view?usp=sharing",
   "config_sha256": "3b527ab43bc1d5deb4ab59aac41a80d8ba3dbc64fb656428206b5118a9c968ee",
   "config_sig": "0pFQ8oKSbpIdBMDef2WCMBf8YtB5K53fq2KsOkYjs-96uyUVhvRbDZnyGlsuYi8R2tgpFqoER6gl2EdTr3LuAQ"
