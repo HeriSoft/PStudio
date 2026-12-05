@@ -1,15 +1,15 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "date": "2026-12-05",
-  "title": "Cài đặt tự tải model",
+  "title": "Bản Free dùng thử Nhận diện",
   "notes": [
-    "Cải tiến: install.bat tự tải model tạo ảnh (10 GB, tải tiếp được khi mất mạng, kiểm tra mã file) – không cần chép model thủ công."
+    "Mới: Bản Free được dùng thử Nhận diện danh tính & code phim 5 lượt/ngày (Pro: 50 lượt/ngày)."
   ],
-  "url": "https://github.com/HeriSoft/PStudio/releases/download/v1.0.6/PhotoStudio-1.0.6-update.zip",
+  "url": "https://github.com/HeriSoft/PStudio/releases/download/v1.0.7/PhotoStudio-1.0.7-update.zip",
   "mirrors": [],
-  "sha256": "f5ca65252281006f8342962ffaeee1870c7bb0c49e3c260e5caadf61e47c3570",
-  "size": 21018790,
-  "sig": "amxGzLSweEzOv3jBz0IlHJT6_SK-PPG8338Y3WBf5vkcMzCaplI8rB4iKHMSdTF1b4VQ96Hb26xOoAMIbZXACg",
+  "sha256": "e8ba0722a033ddf1920cdc703cb274bc882409078142244e14fc68322a299999",
+  "size": 21016541,
+  "sig": "YQa9PZIEUqb6QmcE30N1gw6tPUPiQu6QxNMfipnSAJxA3UlGWV_YG_K7DCf9iIv3h6ZGo2SH7aJ1mChF-ACdAA",
   "config_url": "https://drive.google.com/file/d/1y0TiKOXkfR-RpqIkesBGlKiDBAkCkBV4/view?usp=sharing",
   "config_sha256": "3b527ab43bc1d5deb4ab59aac41a80d8ba3dbc64fb656428206b5118a9c968ee",
   "config_sig": "0pFQ8oKSbpIdBMDef2WCMBf8YtB5K53fq2KsOkYjs-96uyUVhvRbDZnyGlsuYi8R2tgpFqoER6gl2EdTr3LuAQ"
