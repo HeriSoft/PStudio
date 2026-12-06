@@ -1,16 +1,16 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "date": "2026-12-06",
-  "title": "Bảo vệ bản quyền",
+  "title": "Phóng to ảnh",
   "notes": [
-    "Bảo mật: App tự kiểm tra bản quyền (chữ ký số, mã máy, hạn dùng) và phát hiện file bản quyền bị thay; khi đó tự về bản Free.",
-    "Bảo mật: Hạn mức lượt dùng mỗi ngày và chữ ký bản cập nhật do app tự kiểm tra."
+    "Mới: Tab ⤢ Phóng to: làm nét (×1) hoặc phóng to ×2 / ×4 bằng Kandinsky ImageSR 2.0, chỉnh được mức sáng tạo 0–8.",
+    "Sửa lỗi: Bản tiếng Anh: dòng \"hoàn tất · còn N lượt hôm nay\" và chú thích ảnh trong lịch sử đã được dịch."
   ],
-  "url": "https://github.com/HeriSoft/PStudio/releases/download/v1.0.8/PhotoStudio-1.0.8-update.zip",
+  "url": "https://github.com/HeriSoft/PStudio/releases/download/v1.0.9/PhotoStudio-1.0.9-update.zip",
   "mirrors": [],
-  "sha256": "5cf316141eb2c4dfecd2535f4cdf32f786ce86124e9c77029e407b1abbac4fdf",
-  "size": 21067363,
-  "sig": "V-QtD6iUY9RbSuOsvJ6nfatLvnQEkzuW6YkSuFADdFCHjFBWGTlKss5oL_aETX282JCcNVXwzHXUM6peqc_VDw",
+  "sha256": "a66ada6a8b6595c0e47c49b38ad61b03e405d86f9c7456f26d39d222c7a110c9",
+  "size": 21077976,
+  "sig": "OjgmpAXg6U6RBkKzVwvdR7cApc-rDRgvuZ0dvbj1dSn8aSDvWIvmztvbBYW6Rr-26Ea8_kE9CDwEDXPiNCQWCA",
   "config_url": "https://drive.google.com/file/d/1y0TiKOXkfR-RpqIkesBGlKiDBAkCkBV4/view?usp=sharing",
   "config_sha256": "3b527ab43bc1d5deb4ab59aac41a80d8ba3dbc64fb656428206b5118a9c968ee",
   "config_sig": "0pFQ8oKSbpIdBMDef2WCMBf8YtB5K53fq2KsOkYjs-96uyUVhvRbDZnyGlsuYi8R2tgpFqoER6gl2EdTr3LuAQ"
