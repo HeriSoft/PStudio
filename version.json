@@ -1,16 +1,16 @@
 {
-  "version": "1.0.9",
-  "date": "2026-12-06",
-  "title": "Phóng to ảnh",
+  "version": "1.1.0",
+  "date": "2026-12-12",
+  "title": "Editor server 2",
   "notes": [
-    "Mới: Tab ⤢ Phóng to: làm nét (×1) hoặc phóng to ×2 / ×4 bằng Kandinsky ImageSR 2.0, chỉnh được mức sáng tạo 0–8.",
-    "Sửa lỗi: Bản tiếng Anh: dòng \"hoàn tất · còn N lượt hôm nay\" và chú thích ảnh trong lịch sử đã được dịch."
+    "Mới: Sửa ảnh: thêm Editor server 2 với 18 kiểu chỉnh sửa mới (AnyPose, đổi mặt, Any2Real, chân dung siêu thực, Relight, Next Scene, Upscale 2K…).",
+    "Mới: Server 2: chỉnh độ phân giải ảnh ra từ 0.5 đến 4 megapixel."
   ],
-  "url": "https://github.com/HeriSoft/PStudio/releases/download/v1.0.9/PhotoStudio-1.0.9-update.zip",
+  "url": "https://github.com/HeriSoft/PStudio/releases/download/v1.1.0/PhotoStudio-1.1.0-update.zip",
   "mirrors": [],
-  "sha256": "a66ada6a8b6595c0e47c49b38ad61b03e405d86f9c7456f26d39d222c7a110c9",
-  "size": 21077976,
-  "sig": "OjgmpAXg6U6RBkKzVwvdR7cApc-rDRgvuZ0dvbj1dSn8aSDvWIvmztvbBYW6Rr-26Ea8_kE9CDwEDXPiNCQWCA",
+  "sha256": "64de13c491d5a63e1f2c4fe999f6caa61fcb447994f6ce6479c5201ec979639d",
+  "size": 21088655,
+  "sig": "aXjNJohGtYi3BYftlDtm_pvyszQ0D7YkFsSHC0w2gRlW5edVFMy0wDjJIUUdQyZVoGIQP75NrvwzHjZswnT-Dg",
   "config_url": "https://drive.google.com/file/d/1y0TiKOXkfR-RpqIkesBGlKiDBAkCkBV4/view?usp=sharing",
   "config_sha256": "3b527ab43bc1d5deb4ab59aac41a80d8ba3dbc64fb656428206b5118a9c968ee",
   "config_sig": "0pFQ8oKSbpIdBMDef2WCMBf8YtB5K53fq2KsOkYjs-96uyUVhvRbDZnyGlsuYi8R2tgpFqoER6gl2EdTr3LuAQ"
