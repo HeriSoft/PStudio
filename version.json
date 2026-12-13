@@ -1,16 +1,15 @@
 {
-  "version": "1.1.0",
-  "date": "2026-12-12",
-  "title": "Editor server 2",
+  "version": "1.1.1",
+  "date": "2026-12-13",
+  "title": "Sửa lỗi không mở được app",
   "notes": [
-    "Mới: Sửa ảnh: thêm Editor server 2 với 18 kiểu chỉnh sửa mới (AnyPose, đổi mặt, Any2Real, chân dung siêu thực, Relight, Next Scene, Upscale 2K…).",
-    "Mới: Server 2: chỉnh độ phân giải ảnh ra từ 0.5 đến 4 megapixel."
+    "Sửa lỗi: Không còn lỗi \"localhost is not accessible\" khiến app không mở được khi máy đang bận lúc khởi động."
   ],
-  "url": "https://github.com/HeriSoft/PStudio/releases/download/v1.1.0/PhotoStudio-1.1.0-update.zip",
+  "url": "https://github.com/HeriSoft/PStudio/releases/download/v1.1.1/PhotoStudio-1.1.1-update.zip",
   "mirrors": [],
-  "sha256": "64de13c491d5a63e1f2c4fe999f6caa61fcb447994f6ce6479c5201ec979639d",
-  "size": 21088655,
-  "sig": "aXjNJohGtYi3BYftlDtm_pvyszQ0D7YkFsSHC0w2gRlW5edVFMy0wDjJIUUdQyZVoGIQP75NrvwzHjZswnT-Dg",
+  "sha256": "59e2f2032efa4ed65242f121f95e356fec23d1edc2052c6232152a3a81e80d14",
+  "size": 21092985,
+  "sig": "nUv-4OrprvpMDTTS4CC0N8a15-voALKsyuhMNXaj7AnfBycJxN8X-qeSToPkzrpKmZpO8SBuw6-t6DHaEj5sDA",
   "config_url": "https://drive.google.com/file/d/1y0TiKOXkfR-RpqIkesBGlKiDBAkCkBV4/view?usp=sharing",
   "config_sha256": "3b527ab43bc1d5deb4ab59aac41a80d8ba3dbc64fb656428206b5118a9c968ee",
   "config_sig": "0pFQ8oKSbpIdBMDef2WCMBf8YtB5K53fq2KsOkYjs-96uyUVhvRbDZnyGlsuYi8R2tgpFqoER6gl2EdTr3LuAQ"
