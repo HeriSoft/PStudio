@@ -2,4 +2,4 @@
 
 Repo này chỉ chứa `version.json` (đã ký số) và các bản cập nhật ở mục **Releases**. Photo Studio tự kiểm tra và hiện nút Cập nhật khi có bản mới.
 
-Bản mới nhất: **v1.1.1** – Sửa lỗi không mở được app
+Bản mới nhất: **v1.2.0** – Image Turbo trên Cloud

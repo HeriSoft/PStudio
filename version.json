@@ -1,15 +1,18 @@
 {
-  "version": "1.1.1",
+  "version": "1.2.0",
   "date": "2026-12-13",
-  "title": "Sửa lỗi không mở được app",
+  "title": "Image Turbo trên Cloud",
   "notes": [
-    "Sửa lỗi: Không còn lỗi \"localhost is not accessible\" khiến app không mở được khi máy đang bận lúc khởi động."
+    "Mới: Tạo ảnh Image Turbo trên Cloud: không cần tải model ~10 GB, không tốn VRAM (mặc định).",
+    "Mới: Sửa ảnh: thêm Editor server 3 (Image Turbo).",
+    "Mới: LoRA Cloud cho tạo ảnh và Editor server 3 (bản Pro).",
+    "Sửa lỗi: Chạy bằng run.bat không còn lỗi khi cổng 7860 đang bận: tự dùng cổng trống kế tiếp."
   ],
-  "url": "https://github.com/HeriSoft/PStudio/releases/download/v1.1.1/PhotoStudio-1.1.1-update.zip",
+  "url": "https://github.com/HeriSoft/PStudio/releases/download/v1.2.0/PhotoStudio-1.2.0-update.zip",
   "mirrors": [],
-  "sha256": "59e2f2032efa4ed65242f121f95e356fec23d1edc2052c6232152a3a81e80d14",
-  "size": 21092985,
-  "sig": "nUv-4OrprvpMDTTS4CC0N8a15-voALKsyuhMNXaj7AnfBycJxN8X-qeSToPkzrpKmZpO8SBuw6-t6DHaEj5sDA",
+  "sha256": "a9b3bc90d98295d4fc70b67ec62e02ac9bfd8503940d546a4e2bec4eb5d5ae8d",
+  "size": 21133990,
+  "sig": "FOh-203z-AsSqiilGVCF0UdnbFpNSgWy1FEzjc2U3ADBQROUCP5ZUmFxpsXQWQXyAPFSrJVLoSytef1sS2AwAQ",
   "config_url": "https://drive.google.com/file/d/1y0TiKOXkfR-RpqIkesBGlKiDBAkCkBV4/view?usp=sharing",
   "config_sha256": "3b527ab43bc1d5deb4ab59aac41a80d8ba3dbc64fb656428206b5118a9c968ee",
   "config_sig": "0pFQ8oKSbpIdBMDef2WCMBf8YtB5K53fq2KsOkYjs-96uyUVhvRbDZnyGlsuYi8R2tgpFqoER6gl2EdTr3LuAQ"
